@@ -1,0 +1,91 @@
+/* Background */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card container */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 550px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Title */
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 170px;
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #d7d9ff;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.25s;
+    resize: none;
+}
+
+textarea:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 10px rgba(106, 17, 203, 0.3);
+}
+
+/* Buttons container */
+.btns {
+    margin-top: 20px;
+}
+
+/* Common button styling */
+button {
+    padding: 12px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+    color: white;
+    transition: 0.25s;
+    font-weight: 600;
+}
+
+/* Copy Button (Blue) */
+#copyBtn {
+    background: #4f46e5;
+}
+
+#copyBtn:hover {
+    background: #3c36b3;
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.6);
+}
+
+/* Paste Button (Pink) */
+#pasteBtn {
+    background: #ec4899;
+}
+
+#pasteBtn:hover {
+    background: #c1357a;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.6);
+}
+
+/* Status text */
+#status {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #444;
+    font-size: 15px;
+}
